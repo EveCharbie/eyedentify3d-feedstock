@@ -1,5 +1,5 @@
 {% set name = "eyedentify3d" %}
-{% set version = "1.0.6" %}
+{% set version = "1.0.7" %}
 {% set python_min = "3.11" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: b26eeeeaebae793ca496d965a7d532ef3e5b7b75860beeddb0e33b7e0b995c6d
+  sha256: 4c3e7c31187a037001f5a7549fc3bc46760d918652fbd29802984217d4225025
 
 build:
   noarch: python
